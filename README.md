@@ -15,7 +15,14 @@ A **matching decompilation** of the PlayStation game **Legend of Mana**. The pro
 
 This project is a decompilation. It is **not** a recompilation. It is **not** a source port. The repository does not include the game executable, overlay binaries, artwork, audio, or other copyrighted game data. You must provide the required files from your own legally obtained copy of the game.
 
-The goal of this project is to preserve the original game's logic and behavior for research and modding.
+The goal of this project is to preserve the original game's logic and behavior for research, education, and documentation.
+
+## Please read first
+
+- **Purpose** - This is an unofficial project for technical research, education, and documentation. It is not a way to get the game for free, and it does not claim credit for work that other people put years of effort into.
+- **Getting the game** - I do not endorse or condone piracy or obtaining the game through unofficial means.
+- **Support the developers** - If you love this game, or this project made you curious about it, please buy an official release. An [HD remaster](https://sqex.to/LoM) is available for modern consoles and PC. Building this project requires files from the original PlayStation version; the remaster's files will not work.
+- **Questions** - Please do not contact Square Enix or other rights holders about this project. Use this repository's [Issues](https://github.com/celophi/lom-decomp/issues) instead.
 
 ## Status
 
